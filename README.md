@@ -1,2 +1,2 @@
-# old-web-image-resources
-Some image resources for an old web pack in development.
+# Image resources for the old web pack.
+Some images for an old web pack I'm creating will be hosted here as catbox.moe sometimes uploads the images as blank files.
